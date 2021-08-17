@@ -13,7 +13,7 @@
 * Reprovado caso 22
 
 ## Roberto
-* Casos 8 e 10 subir na produção (atualizar no docs)
+* Casos 8 e 10 subir na produção (atualizar no docs) --> Feito em 17/08/2021
 
 
 
