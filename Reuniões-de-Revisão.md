@@ -39,6 +39,6 @@ Lucas comentou que, durante a testagem de issues, pesquisar inicialmente pelo c√
 
 Ryan relatou feedback da equipe da DAJ no sentido de testarmos a acessibilidade das entrevistas em layout mobile.
 
-Encaminhamentos: cada membro resolver dois issues e testar outros dois, feitos por outra pessoa.
+**Encaminhamentos: **cada membro resolver dois issues e testar outros dois, feitos por outra pessoa.
 
 Ata redigida por mim, Ana Rafaela Faria.
