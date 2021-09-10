@@ -6,9 +6,9 @@ Em seguida, passou-se ao "scrum" com os membros que já eram integrantes da fren
 
 Lucas relatou ter feito dois issues e revisado os issues #18 e #22, resolvidos pela @lt22, os quais retornou para "in progress" em razão de pendências:
 
-# 18 - ficou pendente inserir separação de linhas na checagem das entrevistas. Lucas explicou que é necessário adicionar dois "espaços" no código para indicar que a frase seguinte deve ir para a linha de baixo. Mencionei que o PyCharm exclui automaticamente esses espaços, mas que é possível configurá-lo para desativar essa formatação automática.
+#18 - ficou pendente inserir separação de linhas na checagem das entrevistas. Lucas explicou que é necessário adicionar dois "espaços" no código para indicar que a frase seguinte deve ir para a linha de baixo. Mencionei que o PyCharm exclui automaticamente esses espaços, mas que é possível configurá-lo para desativar essa formatação automática.
 
-# 22 - ficou pendente substituir "apartamento" por complemento e retirar a obrigatoriedade da pergunta.
+#22 - ficou pendente substituir "apartamento" por complemento e retirar a obrigatoriedade da pergunta.
 
 Informei não ter conseguido atuar nos issues desde a reunião anterior.
 
