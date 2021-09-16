@@ -1,3 +1,13 @@
+# 16/09/2021
+
+# Lais
+* Tentou o 22, consertou o 18, aprovou o 28*
+
+# Lucas
+* Fez 32 e 33, testei o 26. Não existiam outros para testar *
+
+
+
 # 12/07/2021
 
 ## Ana
