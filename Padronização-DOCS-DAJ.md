@@ -34,7 +34,7 @@ Essa wiki tem como objetivo a padronização das variáveis e outras funções n
 
 ❌ { _dataassinatura }
 
-4. O campo "Local da Assinatura" deve ser preenchido por padrão como Belo Horizonte.
+5. O campo "Local da Assinatura" deve ser preenchido por padrão como Belo Horizonte.
 
 `  - "Cidade: ": cidade`
 
@@ -42,16 +42,16 @@ Essa wiki tem como objetivo a padronização das variáveis e outras funções n
 
 `    default: Belo Horizonte`
 
-5. A variável que corresponde ao campo "Local de Assinatura" deve ser { cidade_assinatura }.
+6. A variável que corresponde ao campo "Local de Assinatura" deve ser { cidade_assinatura }.
 
-6. O campo "Data de Assinatura" deve ser preenchido como today por padrão.
+7. O campo "Data de Assinatura" deve ser preenchido como today por padrão.
 
 `     default: |`
 
 `      ${ today(format='yyyy-MM-dd') }`
 
-7. A variável que corresponde ao campo de "Data de Assinatura" deve ser { data_assinatura }.
+8. A variável que corresponde ao campo de "Data de Assinatura" deve ser { data_assinatura }.
 
-8. Quando se tratar de data de comparecimento, a variável deve ser { data_comparecimento }.
+9. Quando se tratar de data de comparecimento, a variável deve ser { data_comparecimento }.
 
-9. Quando se tratar de cidade de residência do assistido, a variável deve ser { cidade_assistido }.
+10. Quando se tratar de cidade de residência do assistido, a variável deve ser { cidade_assistido }.
