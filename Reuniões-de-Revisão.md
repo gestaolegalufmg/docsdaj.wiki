@@ -1,9 +1,14 @@
+# 21/10/2021
+- lucas fez #42 e 49
+- samuel fez #44
+to do:
+Dividimos os issues restantes e todos se comprometeram a fazer os issues que estão asignados até semana que vem para passarmos 
 # 16/09/2021
 
-# Lais
+Lais
 * Tentou o 22, consertou o 18, aprovou o 28*
 
-# Lucas
+Lucas
 * Fez 32 e 33, testei o 26. Não existiam outros para testar *
 
 
