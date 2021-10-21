@@ -1,6 +1,7 @@
 # 21/10/2021
 - lucas fez #42 e 49
 - samuel fez #44
+
 to do:
 Dividimos os issues restantes e todos se comprometeram a fazer os issues que estão asignados até semana que vem para passarmos 
 # 16/09/2021
