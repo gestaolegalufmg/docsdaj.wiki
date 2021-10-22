@@ -59,6 +59,7 @@ Essa wiki tem como objetivo a padronização das variáveis e outras funções n
 * CPF;
 * Número da ação; e
 * CEP
+
 **2. Como colocar as máscaras?**
 * Para o CPF, veja o nosso [tutorial](https://share.vidyard.com/watch/AMqcdkb7A7fCRKqDpuZVMA), que utiliza o seguinte código:
 ```
