@@ -64,9 +64,6 @@ Essa wiki tem como objetivo a padronização das variáveis e outras funções n
 * Para o CPF, veja o nosso [tutorial](https://share.vidyard.com/watch/AMqcdkb7A7fCRKqDpuZVMA), que utiliza o seguinte código:
 ```
 features:
-  navigation: horizontal
-  progress bar: True
-  question back button: True
   javascript:
     - https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js
 ```
