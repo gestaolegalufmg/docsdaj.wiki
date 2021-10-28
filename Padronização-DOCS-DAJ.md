@@ -54,6 +54,35 @@ Essa wiki tem como objetivo a padronização das variáveis e outras funções n
 
 10. Quando se tratar de cidade de residência do assistido, a variável deve ser { cidade_assistido }.
 
+11. Na seção de checagem sempre separar com "ENTER" uma linha. Por exemplo:
+
+```
+mandatory: True
+section: Checagem I
+progress: 40
+question: |
+  #Confira os seus dados:
+
+  Nome do(a) assistido(a): ${ nome_assistido }
+
+  Número de CPF do(a) Assistido(a): ${ num_cpf }
+
+  Número do Processo: ${ num_autos }
+
+  Local de Assinatura: ${ cidade_assinatura }
+
+  Data de Assinatura: ${ data_assinatura }
+
+  Nome do Patrono: ${ nome_patrono_atual  }
+
+  OAB do Patrono: ${ patrono_estadooab } ${ patrono_numoab  }
+back button: True
+back button label: |
+  Ops, errei. Voltar
+buttons:
+  - Tudo certo! Ver documento: continue
+```
+
 # Máscaras
 **1. Sempre colocar máscara para os seguintes campos:**
 * CPF;
