@@ -34,7 +34,7 @@ Essa wiki tem como objetivo a padronização das variáveis e outras funções n
 
 5. O campo "Local da Assinatura" deve ser preenchido por padrão como Belo Horizonte.
 
-`  - "Cidade: ": cidade`
+`  - "Cidade: ": cidade_assinatura`
 
 `    datatype: string`
 
